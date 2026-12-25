@@ -210,7 +210,7 @@ footer nav a:hover{color:#fff}
 .stage{position:relative;display:grid;place-items:center;min-height:440px;perspective:1100px}
 .stage::before{content:"";position:absolute;inset:8% 6%;background:radial-gradient(closest-side,rgba(30,167,238,.42),transparent 72%);filter:blur(6px)}
 .logo3d{position:relative;width:min(300px,64vw);aspect-ratio:1;transform-style:preserve-3d;animation:spin3d 14s ease-in-out infinite}
-.ly{position:absolute;inset:0;border-radius:42px;background:url(img/logo-ie.webp) center/cover;transform:translateZ(var(--z,0));filter:brightness(.42) saturate(.7) hue-rotate(8deg)}
+.ly{position:absolute;inset:0;border-radius:42px;background:url(img/logo-icme.webp) center/cover;transform:translateZ(var(--z,0));filter:brightness(.42) saturate(.7) hue-rotate(8deg)}
 .ly.front{filter:none;box-shadow:0 0 0 2px rgba(255,255,255,.5),0 30px 60px rgba(0,0,0,.35)}
 .ly.front::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:250% 100%;animation:shine 7s ease-in-out infinite}
 .floor{position:absolute;bottom:34px;width:240px;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);animation:floorp 14s ease-in-out infinite}
@@ -546,3 +546,13 @@ main,body{overflow-x:clip}
 @media (min-width:821px){.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px}.nav{order:3;width:100%;margin-left:0;justify-content:center;flex-wrap:wrap}}
 
 .lang{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgba(127,140,160,.18);flex:none}.lang a{padding:5px 10px;border-radius:999px;font-size:.78rem;font-weight:700;color:inherit;text-decoration:none;line-height:1}.lang a[aria-current]{background:#0a78c2;color:#fff}@media (max-width:520px){.top .wrap{column-gap:8px}.top .brand{gap:8px;min-width:0;flex:1 1 0}.top .brand img{width:40px;height:40px}.top .brand b{font-size:.78rem;line-height:1.2;display:block;white-space:normal}.top .brand small{display:none}.top .flags svg{width:18px;height:13px}.lang a{padding:4px 6px;font-size:.7rem}}
+
+/* logo ICME */
+.brand img,footer .brand img{width:128px;height:46px;object-fit:contain;border-radius:8px}
+.logo3d{width:min(480px,82vw);aspect-ratio:16/9}
+.ly{border-radius:22px}
+.flogo{background:#0a1428;padding:8px;border:1px solid rgba(127,200,240,.25)}
+.flogo img{width:300px;max-width:100%}
+.fname{margin-top:12px;font-weight:800}
+@media(max-width:820px){.brand img,footer .brand img{width:84px;height:30px;border-radius:5px}.brand{gap:8px}}
+@media(max-width:820px){.top .brand img{width:80px;min-width:80px;height:30px}.top .brand b{font-size:.8rem}}
